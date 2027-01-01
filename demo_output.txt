@@ -1,0 +1,9 @@
+Simulated WAN RTT = 400 ms per POST. Node startup excluded.
+127.0.0.1 - - [01/Jan/2027 03:04:11] "POST /api/register HTTP/1.1" 400 -
+server invalid requests=1 HTTP=400 446.14 ms
+client invalid requests=0 HTTP=local 0.13 ms
+Avoided wait for invalid data: 446.01 ms
+127.0.0.1 - - [01/Jan/2027 03:04:11] "POST /api/register HTTP/1.1" 201 -
+client valid requests=1 HTTP=201 405.22 ms
+127.0.0.1 - - [01/Jan/2027 03:04:12] "POST /api/register HTTP/1.1" 201 -
+server valid requests=1 HTTP=201 404.51 ms
