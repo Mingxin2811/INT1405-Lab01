@@ -4,7 +4,7 @@
 |---|---|
 | Trường | Học viện Công nghệ Bưu chính Viễn thông – Phân hiệu Thành phố Hồ Chí Minh |
 | Khoa | Công nghệ Thông tin 2 |
-| Học phần | INT1405 – Hệ thống Phân tán |
+| Học phần | INT1405 – Các hệ thống Phân tán |
 | Lớp học phần | Nhóm 2 · Học kỳ 1 · Năm học 2026–2027 |
 | Sinh viên | Nguyễn Minh Tâm |
 | Mã sinh viên | N23DCCN053 |
